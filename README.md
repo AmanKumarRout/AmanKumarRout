@@ -4,7 +4,7 @@
 ### Building Solutions for Finance &
 ### Python • SQL • Machine Learning • Data Engineering • OOPS • Data Structures • JAVA • Quant Finance • 
 
-# About Me
+## About Me
 ### I'm a final-year Computer Science student passionate about Artificial Intelligence, Data Engineering, and Financial Analytics. I enjoy building data-driven applications that combine machine learning, software engineering, and quantitative analysis to solve real-world problems. My long-term goal is to work as an AI/Data Engineer in fintech while contributing to research in machine learning and investment analytics.
 
 ## I'm Currently learning
