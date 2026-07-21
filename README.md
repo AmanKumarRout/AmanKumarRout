@@ -1,11 +1,11 @@
 ## Hi there 👋 I'm Aman or AKR
 
-# AI & Data Engineering Student
-# Building Solutions for Finance &
-# Python • SQL • Machine Learning • Data Engineering • JAVA • Quant Finance
+### AI & Data Engineering Student
+### Building Solutions for Finance &
+### Python • SQL • Machine Learning • Data Engineering • JAVA • Quant Finance
 
-### About Me
-# I'm a final-year Computer Science student passionate about Artificial Intelligence, Data Engineering, and Financial Analytics. I enjoy building data-driven applications that combine machine learning, software engineering, and quantitative analysis to solve real-world problems. My long-term goal is to work as an AI/Data Engineer in fintech while contributing to research in machine learning and investment analytics.
+# About Me
+### I'm a final-year Computer Science student passionate about Artificial Intelligence, Data Engineering, and Financial Analytics. I enjoy building data-driven applications that combine machine learning, software engineering, and quantitative analysis to solve real-world problems. My long-term goal is to work as an AI/Data Engineer in fintech while contributing to research in machine learning and investment analytics.
 <!--
 **AmanKumarRout/AmanKumarRout** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
