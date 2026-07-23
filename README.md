@@ -28,8 +28,8 @@
 
 ## Certifications 📑:
 #### ![Pandas](https://www.kaggle.com/learn/certification/amankrout/pandas)
-#### Oracle Agentic AI Foundations Associate - https://catalog-education.oracle.com/ords/certview/sharebadge?id=11ED7C97060B5FEB130DDC44C7CC1BF4AC49B2C40CF69D06DD18CF5405B87849
-#### Career Essentials in Generative AI by Microsoft and LinkedIn - https://www.linkedin.com/learning/certificates/b62ca0611a15e87f5fb05c4571ae4c0b065cda1f8872c015618a6db823c77349?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BwPdilzOQS0auRN9Qh%2F90EQ%3D%3D
+#### ![Oracle Agentic AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=11ED7C97060B5FEB130DDC44C7CC1BF4AC49B2C40CF69D06DD18CF5405B87849)
+#### ![Career Essentials in Generative AI by Microsoft and LinkedIn](https://www.linkedin.com/learning/certificates/b62ca0611a15e87f5fb05c4571ae4c0b065cda1f8872c015618a6db823c77349?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BwPdilzOQS0auRN9Qh%2F90EQ%3D%3D)
 
 ## Connect with me 👇🏼:
 ##### Gmail : amank.rout123@gmail.com 
